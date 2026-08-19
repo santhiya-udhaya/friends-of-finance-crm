@@ -1,0 +1,575 @@
+{
+  "members": [
+    {
+      "id": "member-2",
+      "name": "Mina Okafor",
+      "role": "Controller",
+      "company": "Juniper Works",
+      "financeArea": "Accounting operations",
+      "joinDate": "2026-08-07",
+      "communitySpace": "Operations Lab",
+      "owner": "Santhiya",
+      "nextAction": "Invite to relevant discussion",
+      "createdAt": "2026-08-07T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-3",
+      "name": "Theo Park",
+      "role": "Head of Finance",
+      "company": "Brightwell Studio",
+      "financeArea": "Finance leadership",
+      "joinDate": "2026-07-22",
+      "communitySpace": "Finance Leadership",
+      "owner": "Community Manager",
+      "nextAction": "Check in",
+      "createdAt": "2026-07-22T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-4",
+      "name": "Leena Shah",
+      "role": "FP&A Lead",
+      "company": "Cedar & Finch",
+      "financeArea": "Forecasting",
+      "joinDate": "2026-08-10",
+      "communitySpace": "Founders Circle",
+      "nextAction": "Suggest relevant community space",
+      "createdAt": "2026-08-10T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-5",
+      "name": "Jon Bell",
+      "role": "Finance Analyst",
+      "company": "Orbit Grove",
+      "financeArea": "Data and reporting",
+      "joinDate": "2026-06-28",
+      "communitySpace": "Tools & Systems",
+      "owner": "Community Manager",
+      "nextAction": "Invite contribution",
+      "createdAt": "2026-06-28T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-6",
+      "name": "Nia Mensah",
+      "role": "CFO",
+      "company": "Harborlight Co",
+      "financeArea": "Strategic finance",
+      "joinDate": "2026-06-13",
+      "communitySpace": "Finance Leadership",
+      "owner": "Finance Community Lead",
+      "nextAction": "Re-engage after inactivity",
+      "createdAt": "2026-06-13T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-7",
+      "name": "Samir Cole",
+      "role": "Revenue Operations",
+      "company": "Morrow Labs",
+      "financeArea": "Revenue operations",
+      "joinDate": "2026-05-27",
+      "communitySpace": "Operations Lab",
+      "owner": "Finance Community Lead",
+      "nextAction": "Send welcome message",
+      "createdAt": "2026-05-27T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-8",
+      "name": "Rhea Lin",
+      "role": "Finance Director",
+      "company": "Paper Kite",
+      "financeArea": "People and process",
+      "joinDate": "2026-05-06",
+      "communitySpace": "Career Growth",
+      "owner": "Santhiya",
+      "nextAction": "Invite to relevant discussion",
+      "createdAt": "2026-05-06T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-9",
+      "name": "Owen Brooks",
+      "role": "Founder",
+      "company": "Maple Metric",
+      "financeArea": "Cash flow",
+      "joinDate": "2026-03-27",
+      "communitySpace": "Founders Circle",
+      "owner": "Santhiya",
+      "nextAction": "Check in",
+      "createdAt": "2026-03-27T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-10",
+      "name": "Ivy Stone",
+      "role": "Bookkeeper",
+      "company": "Pinecone Digital",
+      "financeArea": "Bookkeeping",
+      "joinDate": "2026-08-13",
+      "communitySpace": "Operations Lab",
+      "owner": "Finance Community Lead",
+      "nextAction": "Suggest relevant community space",
+      "createdAt": "2026-08-13T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-11",
+      "name": "Kai Rivera",
+      "role": "Finance Lead",
+      "company": "Blue Oak Systems",
+      "financeArea": "Systems and automation",
+      "joinDate": "2026-08-01",
+      "communitySpace": "Tools & Systems",
+      "owner": "Santhiya",
+      "nextAction": "Invite contribution",
+      "createdAt": "2026-08-01T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-12",
+      "name": "Priya Nair",
+      "role": "VP Finance",
+      "company": "Cloudberry House",
+      "financeArea": "Finance leadership",
+      "joinDate": "2026-07-15",
+      "communitySpace": "Finance Leadership",
+      "owner": "Community Manager",
+      "nextAction": "Re-engage after inactivity",
+      "createdAt": "2026-07-15T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-13",
+      "name": "Eli Ward",
+      "role": "Ops Manager",
+      "company": "Kindred Supply",
+      "financeArea": "Operations",
+      "joinDate": "2026-06-02",
+      "communitySpace": "Operations Lab",
+      "owner": "Finance Community Lead",
+      "nextAction": "Send welcome message",
+      "createdAt": "2026-06-02T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-14",
+      "name": "Zara Cole",
+      "role": "Finance Partner",
+      "company": "Lumen Fieldworks",
+      "financeArea": "Business partnering",
+      "joinDate": "2026-04-11",
+      "communitySpace": "Career Growth",
+      "owner": "Santhiya",
+      "nextAction": "Invite to relevant discussion",
+      "createdAt": "2026-04-11T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-15",
+      "name": "Noah Grant",
+      "role": "Founder",
+      "company": "Willow & Co",
+      "financeArea": "Founder finance",
+      "joinDate": "2026-08-17",
+      "communitySpace": "Founders Circle",
+      "owner": "Community Manager",
+      "nextAction": "Check in",
+      "createdAt": "2026-08-17T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    },
+    {
+      "id": "member-16",
+      "name": "Uma Chen",
+      "role": "Treasury Lead",
+      "company": "Silver Fern",
+      "financeArea": "Treasury",
+      "joinDate": "2026-07-08",
+      "communitySpace": "Tools & Systems",
+      "owner": "Finance Community Lead",
+      "nextAction": "Suggest relevant community space",
+      "createdAt": "2026-07-08T12:04:34.184Z",
+      "followUpStatus": "Open",
+      "followUpDueDate": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "6dc8c50c-b9ad-45ed-af43-a90f0350a317",
+      "memberId": "member-2",
+      "date": "2026-08-15",
+      "type": "Viewed content",
+      "communitySpace": "Operations Lab",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "fe3584bb-465e-4961-b142-72f82b059133",
+      "memberId": "member-2",
+      "date": "2026-08-12",
+      "type": "Posted a question",
+      "communitySpace": "Operations Lab",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "2401d28b-4613-45d7-8017-af33b6d34386",
+      "memberId": "member-3",
+      "date": "2026-08-14",
+      "type": "Posted a question",
+      "communitySpace": "Finance Leadership",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "9d9acb34-e387-414b-86e5-b1d8203cfdbc",
+      "memberId": "member-3",
+      "date": "2026-08-11",
+      "type": "Commented",
+      "communitySpace": "Finance Leadership",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "d4c9255e-4293-4848-ae51-24e35558d64f",
+      "memberId": "member-3",
+      "date": "2026-08-08",
+      "type": "Replied",
+      "communitySpace": "Finance Leadership",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "18ae77c3-c6c1-4ff5-8181-438b010b9db2",
+      "memberId": "member-3",
+      "date": "2026-08-05",
+      "type": "Shared a resource",
+      "communitySpace": "Finance Leadership",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "abc1789b-6e91-44a7-94f3-1d414cbf3883",
+      "memberId": "member-3",
+      "date": "2026-08-02",
+      "type": "Participated in a peer discussion",
+      "communitySpace": "Finance Leadership",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "7930cba6-b16b-4771-a41a-9b1dbc9be006",
+      "memberId": "member-3",
+      "date": "2026-07-30",
+      "type": "Attended a community activity",
+      "communitySpace": "Finance Leadership",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "03d28b5a-8454-48a8-89ec-d99498c3758b",
+      "memberId": "member-3",
+      "date": "2026-07-27",
+      "type": "Joined community",
+      "communitySpace": "Finance Leadership",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "7219ef06-c391-47aa-ab18-249779c319d9",
+      "memberId": "member-3",
+      "date": "2026-07-24",
+      "type": "Viewed content",
+      "communitySpace": "Finance Leadership",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "89028f40-3bc7-4a86-98be-ba141dbb458c",
+      "memberId": "member-3",
+      "date": "2026-07-22",
+      "type": "Posted a question",
+      "communitySpace": "Finance Leadership",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "a5e91a39-b5b5-43b8-b2cc-fa1a6f6224fc",
+      "memberId": "member-4",
+      "date": "2026-08-13",
+      "type": "Commented",
+      "communitySpace": "Founders Circle",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "f2b4d822-e953-4cae-922e-0c5ff19182a7",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Replied",
+      "communitySpace": "Founders Circle",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "74879931-a378-4edc-a84b-fc66c51d92a6",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Shared a resource",
+      "communitySpace": "Founders Circle",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "b7beccef-eaeb-4510-ad2c-04160a720e8d",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Participated in a peer discussion",
+      "communitySpace": "Founders Circle",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "6fc26741-1802-46e5-abdc-1b71634fafbe",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Attended a community activity",
+      "communitySpace": "Founders Circle",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "628e29c0-035e-4c5f-a74f-d30cb6fc4212",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Joined community",
+      "communitySpace": "Founders Circle",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "a1907cad-d3b9-457c-b48e-3bd2a62ed35c",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Viewed content",
+      "communitySpace": "Founders Circle",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "7c686876-caa4-4b0a-8b99-bea6e01b4d48",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Posted a question",
+      "communitySpace": "Founders Circle",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "53bb3dec-94d2-4acc-a587-1166469fbaeb",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Commented",
+      "communitySpace": "Founders Circle",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "382cf327-2d44-45fe-9f5f-ec8ad39f51f3",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Replied",
+      "communitySpace": "Founders Circle",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "58faba37-0f2f-4e20-905a-de0a706da56d",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Shared a resource",
+      "communitySpace": "Founders Circle",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "2795322f-ded6-40af-ada5-09b12cdd86f6",
+      "memberId": "member-4",
+      "date": "2026-08-10",
+      "type": "Participated in a peer discussion",
+      "communitySpace": "Founders Circle",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "6bb506b0-0c39-4786-bc59-e028a7a83963",
+      "memberId": "member-6",
+      "date": "2026-08-11",
+      "type": "Shared a resource",
+      "communitySpace": "Finance Leadership",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "5015af6d-8c84-42d0-95ce-92825a8be51a",
+      "memberId": "member-6",
+      "date": "2026-08-08",
+      "type": "Participated in a peer discussion",
+      "communitySpace": "Finance Leadership",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "29a8e8f7-7c2b-4aac-b703-26431b291ca1",
+      "memberId": "member-6",
+      "date": "2026-08-05",
+      "type": "Attended a community activity",
+      "communitySpace": "Finance Leadership",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "7586ca22-2603-490e-a763-bd66d2d80719",
+      "memberId": "member-6",
+      "date": "2026-08-02",
+      "type": "Joined community",
+      "communitySpace": "Finance Leadership",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "58082d85-0732-4a18-9014-9260374ee3e0",
+      "memberId": "member-6",
+      "date": "2026-07-30",
+      "type": "Viewed content",
+      "communitySpace": "Finance Leadership",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "9c23cf65-d518-4e29-bc56-04c69f19ddd3",
+      "memberId": "member-7",
+      "date": "2026-06-20",
+      "type": "Participated in a peer discussion",
+      "communitySpace": "Operations Lab",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "b5a3f851-61fa-4eb8-af52-898644af8231",
+      "memberId": "member-11",
+      "date": "2026-08-06",
+      "type": "Posted a question",
+      "communitySpace": "Tools & Systems",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "490edd9b-d64a-4241-8c0a-3217cbabde1d",
+      "memberId": "member-11",
+      "date": "2026-08-03",
+      "type": "Commented",
+      "communitySpace": "Tools & Systems",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "dbb62125-2300-44c2-9f10-dd651db086e4",
+      "memberId": "member-11",
+      "date": "2026-08-01",
+      "type": "Replied",
+      "communitySpace": "Tools & Systems",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "8ca4eb2e-0964-42d5-9411-115e759ff7a4",
+      "memberId": "member-12",
+      "date": "2026-08-05",
+      "type": "Commented",
+      "communitySpace": "Finance Leadership",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "2086a525-6ccd-4372-ad72-667621eb518f",
+      "memberId": "member-12",
+      "date": "2026-08-02",
+      "type": "Replied",
+      "communitySpace": "Finance Leadership",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "19ca7131-f9b2-49a0-a9d0-9085f2db5542",
+      "memberId": "member-12",
+      "date": "2026-07-30",
+      "type": "Shared a resource",
+      "communitySpace": "Finance Leadership",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "9169ed5d-c2bf-4ac0-9972-a5200a0c6293",
+      "memberId": "member-12",
+      "date": "2026-07-27",
+      "type": "Participated in a peer discussion",
+      "communitySpace": "Finance Leadership",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "05806e7f-d04d-43e4-a1b4-267db5bffc50",
+      "memberId": "member-12",
+      "date": "2026-07-24",
+      "type": "Attended a community activity",
+      "communitySpace": "Finance Leadership",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "3036e27e-d244-4cb5-95bc-df452a080ba9",
+      "memberId": "member-12",
+      "date": "2026-07-21",
+      "type": "Joined community",
+      "communitySpace": "Finance Leadership",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "576372b9-6598-41e6-9f42-3c609b415f9d",
+      "memberId": "member-12",
+      "date": "2026-07-18",
+      "type": "Viewed content",
+      "communitySpace": "Finance Leadership",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "46bef10b-2af1-4ff3-9119-5acdbd54fe93",
+      "memberId": "member-12",
+      "date": "2026-07-15",
+      "type": "Posted a question",
+      "communitySpace": "Finance Leadership",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "9f718c4d-a3fb-4b97-97bd-44e1941047c1",
+      "memberId": "member-12",
+      "date": "2026-07-15",
+      "type": "Commented",
+      "communitySpace": "Finance Leadership",
+      "description": "Joined a thoughtful peer exchange"
+    },
+    {
+      "id": "e3c6df7b-2a41-4c74-b6c2-a675adeb7017",
+      "memberId": "member-12",
+      "date": "2026-07-15",
+      "type": "Replied",
+      "communitySpace": "Finance Leadership",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "6f5d3a96-498a-4a6c-a74c-dffc018ab5f6",
+      "memberId": "member-12",
+      "date": "2026-07-15",
+      "type": "Shared a resource",
+      "communitySpace": "Finance Leadership",
+      "description": "Shared a practical finance workflow"
+    },
+    {
+      "id": "3dcaab7b-6b62-4a4b-b717-00fcdee1282e",
+      "memberId": "member-16",
+      "date": "2026-08-01",
+      "type": "Attended a community activity",
+      "communitySpace": "Tools & Systems",
+      "description": "Explored a community resource"
+    },
+    {
+      "id": "f059fc30-67af-4f42-888b-af5919f4de83",
+      "memberId": "member-16",
+      "date": "2026-07-29",
+      "type": "Joined community",
+      "communitySpace": "Tools & Systems",
+      "description": "Shared a practical finance workflow"
+    }
+  ]
+}
